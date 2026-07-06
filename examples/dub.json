@@ -1,0 +1,13 @@
+{
+	"description": "pathfind examples",
+	"dependencies": {
+		"parin": "~>0.1.22",
+        "pathfind": {"path": "../"}
+	},
+	"authors": [
+		"Sergei Giniatulin"
+	],
+	"copyright": "Copyright © 2026, Sergei Giniatulin",
+	"license": "MIT",
+	"name": "examples"
+}

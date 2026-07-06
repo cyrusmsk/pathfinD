@@ -1,0 +1,42 @@
+{
+	"description": "Pathfind algorithms in D",
+	"license": "MIT",
+	"authors": [
+		"Sergei Giniatulin"
+	],
+	"copyright": "Copyright © 2026, Sergei Giniatulin",
+	"name": "pathfind",
+	"sourcePaths": ["source"],
+	"importPaths": ["source"],
+	"configurations": [
+		{
+			"name": "library",
+			"targetType": "library",
+			"excludedSourceFiles": ["source/app.d"]
+		},
+		{
+			"name": "betterc",
+			"targetType": "library",
+			"dflags": ["-betterC"],
+			"excludedSourceFiles": ["source/app.d"],
+			"lflags": ["-lc"]
+		},
+		{
+			"name": "betterc_test",
+			"targetType": "executable",
+			"dflags": ["-betterC"],
+			"excludedSourceFiles": ["source/app.d"],
+			"sourcePaths": ["source", "tests"],
+			"mainSourceFile": "tests/test.d",
+			"lflags": ["-lc"]
+		},
+		{
+			"name": "unittest",
+			"targetType": "executable",
+			"excludedSourceFiles": ["source/app.d"],
+			"sourcePaths": ["source", "tests"],
+			"mainSourceFile": "tests/test.d",
+			"buildOptions": ["unittests"]
+		}
+	]
+}
